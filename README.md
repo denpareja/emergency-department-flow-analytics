@@ -110,17 +110,25 @@ The final processed dataset contained **222 unique ED visits with no missing LOS
 
 ## Exploratory Data Analysis
 
+## Key Visualizations
+
 ### ED Arrival Patterns
 
-ED arrivals in the sample were concentrated primarily from late morning through the evening.
+![Emergency Department Arrivals by Hour](reports/figures/ed_arrivals_by_hour.png)
 
-The highest observed arrival volume occurred at:
+ED arrivals in the sample were concentrated from late morning through the evening, with the highest observed arrival volume at 18:00.
 
-> **18:00 — 20 ED visits**
+### Arrival Volume and Observed LOS Workload
 
-Arrival activity was substantially lower during overnight hours.
+![ED Arrival Volume and Observed LOS Workload](reports/figures/ed_hourly_workload.png)
 
-Because the dataset contains only 222 encounters, individual hourly estimates — particularly during low-volume periods — may be unstable.
+Arrival volume alone did not fully capture the observed workload. Combining arrival counts with cumulative LOS hours provides an additional perspective on periods of potentially higher operational burden.
+
+### Prolonged ED Stays by Arrival Shift
+
+![Prolonged ED Stay Rate by Arrival Shift](reports/figures/prolonged_stays_by_shift.png)
+
+The afternoon shift showed the highest observed proportion of ED visits exceeding 12 hours. These findings are descriptive patterns from the 222-visit sample.
 
 ---
 
